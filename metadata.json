@@ -1,0 +1,6 @@
+{
+  "name": "Strat5 Quant Analytics & Strategy Lab",
+  "description": "Plateforme quantitative d'analyse et d'explication de la stratégie Strat 5 : diagnostic des 24 variantes de backtest, décomposition des règles de sortie, courbes d'équité et filtres de tendance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
